@@ -1,14 +1,14 @@
 {
-  "version": "0.3.26",
+  "version": "0.4.0",
   "notes": "",
-  "pub_date": "2026-11-25T21:58:16.270Z",
+  "pub_date": "2026-12-01T19:32:48.476Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazFMSGs3akxsU0JzVGFVc1BUY3d0THIrZE5iNGxmeHJoWnZ4MmxMZlVnVi9leTRHZERVL0lZVmduSDRZU1loNzRqNGQ2TlJIOXZyblFnZVp6UVExNWdRQUdPNlBqQlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjQzODkxCWZpbGU6SW5ib3guYXBwLnRhci5negl2ZXJzaW9uOjAuMy4yNgp2VTV3RWk0b094YjJXS0xxT3ZCaGg0R2g4QTZFMnVwV3g4enlDa3RNRTVObUI1N3pRbDk2NEE2N3BhUXJxM2F3bnV3eWtIU0ZwZFhDb3oySXA4aEZBQT09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazFMSGs3akxsU0doYUpSdVJjdUMxYXZTS3JJU3lSbFR0bndDRnpwOTZvNXMzUUEva2ZGMlNMVVZ6SnJFU0prVUVEYndBUGIzbjFsT0lFajBaOWg0d2hrcy9HR2FPYVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUzMTc4CWZpbGU6SW5ib3guYXBwLnRhci5negl2ZXJzaW9uOjAuNC4wClorOU9pSWZGMmRkWTNiakNZTW9CSEgzVXN1SGJzRGljZEdLYUg2UElFYkdLb1EwK3ByV0Vhc2ZVT09MRkVLSWFCMngxb045UmZZWGJWc3JRYnR4bkF3PT0K",
       "url": "https://github.com/mikebronka/inbox-releases/releases/latest/download/Inbox_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazFMSGs3akxsU0JzVGFVc1BUY3d0THIrZE5iNGxmeHJoWnZ4MmxMZlVnVi9leTRHZERVL0lZVmduSDRZU1loNzRqNGQ2TlJIOXZyblFnZVp6UVExNWdRQUdPNlBqQlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjQzODkxCWZpbGU6SW5ib3guYXBwLnRhci5negl2ZXJzaW9uOjAuMy4yNgp2VTV3RWk0b094YjJXS0xxT3ZCaGg0R2g4QTZFMnVwV3g4enlDa3RNRTVObUI1N3pRbDk2NEE2N3BhUXJxM2F3bnV3eWtIU0ZwZFhDb3oySXA4aEZBQT09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazFMSGs3akxsU0doYUpSdVJjdUMxYXZTS3JJU3lSbFR0bndDRnpwOTZvNXMzUUEva2ZGMlNMVVZ6SnJFU0prVUVEYndBUGIzbjFsT0lFajBaOWg0d2hrcy9HR2FPYVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUzMTc4CWZpbGU6SW5ib3guYXBwLnRhci5negl2ZXJzaW9uOjAuNC4wClorOU9pSWZGMmRkWTNiakNZTW9CSEgzVXN1SGJzRGljZEdLYUg2UElFYkdLb1EwK3ByV0Vhc2ZVT09MRkVLSWFCMngxb045UmZZWGJWc3JRYnR4bkF3PT0K",
       "url": "https://github.com/mikebronka/inbox-releases/releases/latest/download/Inbox_aarch64.app.tar.gz"
     }
   }
