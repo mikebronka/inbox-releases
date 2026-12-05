@@ -1,15 +1,15 @@
 {
-  "version": "0.4.0",
+  "version": "0.4.1",
   "notes": "",
-  "pub_date": "2026-12-01T19:32:48.476Z",
+  "pub_date": "2026-12-05T17:10:13.039Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazFMSGs3akxsU0dvaTEwUi8xeWQ2Ukc3WGd6TFpxRDZFZXlmOG16VXNZVkxSZUViMk1JblpsVEZrZ0pGWk1mOGhBeGQ1K0NTTDJUcnVIWmpBZ2lFNTlMN1lWYURtSGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUwNzA4CWZpbGU6SW5ib3hfMC40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4wCitKTFdkdDZLSzlFcjNIQW5ESjkxakd0SVRSMUNPT084b0x4dURHRmpPTjBGc2lnUTVaRk52UW1PcEVKZWpUMUt2dkg1UXIvWS9YWnRTNGZMS2U2aEFBPT0K",
-      "url": "https://github.com/mikebronka/inbox-releases/releases/latest/download/Inbox_0.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazFMSGs3akxsU0N2NjJkTDNwN2t3MEIrMUhUWlFzeVF3bTR5dTRia0VzSmE5cVNIZEtid0kxWmJnZFhDa0MwUUlJNlIyWUxFeFFQYkV1Y1Jpa053YmF0a2xCZWZuMUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDkwNjAzCWZpbGU6SW5ib3hfMC40LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4xClhTTmVHbzRKNEZOQytDYXVycURPaDNGV2RoMmVJNjZWSDhwV242cHJuUDBsZHE5c1BlUjY4dW4rdi9vK2VBM0l5KzhhRWxubWhSTVhpUHpQVnIzNUN3PT0K",
+      "url": "https://github.com/mikebronka/inbox-releases/releases/latest/download/Inbox_0.4.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazFMSGs3akxsU0dvaTEwUi8xeWQ2Ukc3WGd6TFpxRDZFZXlmOG16VXNZVkxSZUViMk1JblpsVEZrZ0pGWk1mOGhBeGQ1K0NTTDJUcnVIWmpBZ2lFNTlMN1lWYURtSGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUwNzA4CWZpbGU6SW5ib3hfMC40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4wCitKTFdkdDZLSzlFcjNIQW5ESjkxakd0SVRSMUNPT084b0x4dURHRmpPTjBGc2lnUTVaRk52UW1PcEVKZWpUMUt2dkg1UXIvWS9YWnRTNGZMS2U2aEFBPT0K",
-      "url": "https://github.com/mikebronka/inbox-releases/releases/latest/download/Inbox_0.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazFMSGs3akxsU0N2NjJkTDNwN2t3MEIrMUhUWlFzeVF3bTR5dTRia0VzSmE5cVNIZEtid0kxWmJnZFhDa0MwUUlJNlIyWUxFeFFQYkV1Y1Jpa053YmF0a2xCZWZuMUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDkwNjAzCWZpbGU6SW5ib3hfMC40LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4xClhTTmVHbzRKNEZOQytDYXVycURPaDNGV2RoMmVJNjZWSDhwV242cHJuUDBsZHE5c1BlUjY4dW4rdi9vK2VBM0l5KzhhRWxubWhSTVhpUHpQVnIzNUN3PT0K",
+      "url": "https://github.com/mikebronka/inbox-releases/releases/latest/download/Inbox_0.4.1_x64-setup.exe"
     }
   }
 }
