@@ -1,23 +1,23 @@
 {
-  "version": "0.4.2",
+  "version": "0.4.3",
   "notes": "",
-  "pub_date": "2026-12-06T18:27:46.463Z",
+  "pub_date": "2026-12-13T13:54:18.738Z",
   "platforms": {
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazFMSGs3akxsU0ZpaG00QXRTU0g2VSsxa3Bjei84WDRhWGVvcm4rcUVaQ0JsdkhTSzJ2aDlHWWdZRXlUclMwOG5WditUakxvLzdzaklOMitQM3oxdHpFSjRVME0yalF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgwMjQzCWZpbGU6SW5ib3hfMC40LjJfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjQuMgpUb0xvdUFzMDM1OFEveHdmVG54NzF0V0dFbVkvUHdGSUxwdlA1QzdINUtjTmZsdzQ5c3Z2Z0lNa25ZZTlEeTEzT0tpKzVXMS9wdTZvNGdaSElybWRBdz09Cg==",
-      "url": "https://github.com/mikebronka/inbox-releases/releases/latest/download/Inbox_0.4.2_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazFMSGs3akxsU0xvOUlmTEN0aCs5ZXJkSlpSS21nYUx5QnRNalVLbWErY0hJandtT2ZMelgxczAyelBNVmhTRHFUdW0yMzJCY3dNZW9KcHdGdTgzaWxrTzdITVVMUmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTcwMDEyCWZpbGU6SW5ib3hfMC40LjNfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjQuMwpLS3Y4MnIwTHN0TDRaWm5TWElrSlFBN3JYUHNVUVBUbXlCNFcrVitoM3FNYm9BYzVockVLRmxNbndhaFBwVVJVdmxlR3krVVFueXc5cnVZSWNNemhCUT09Cg==",
+      "url": "https://github.com/mikebronka/inbox-releases/releases/latest/download/Inbox_0.4.3_amd64.AppImage"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazFMSGs3akxsU0ZpaG00QXRTU0g2VSsxa3Bjei84WDRhWGVvcm4rcUVaQ0JsdkhTSzJ2aDlHWWdZRXlUclMwOG5WditUakxvLzdzaklOMitQM3oxdHpFSjRVME0yalF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgwMjQzCWZpbGU6SW5ib3hfMC40LjJfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjQuMgpUb0xvdUFzMDM1OFEveHdmVG54NzF0V0dFbVkvUHdGSUxwdlA1QzdINUtjTmZsdzQ5c3Z2Z0lNa25ZZTlEeTEzT0tpKzVXMS9wdTZvNGdaSElybWRBdz09Cg==",
-      "url": "https://github.com/mikebronka/inbox-releases/releases/latest/download/Inbox_0.4.2_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazFMSGs3akxsU0xvOUlmTEN0aCs5ZXJkSlpSS21nYUx5QnRNalVLbWErY0hJandtT2ZMelgxczAyelBNVmhTRHFUdW0yMzJCY3dNZW9KcHdGdTgzaWxrTzdITVVMUmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTcwMDEyCWZpbGU6SW5ib3hfMC40LjNfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjQuMwpLS3Y4MnIwTHN0TDRaWm5TWElrSlFBN3JYUHNVUVBUbXlCNFcrVitoM3FNYm9BYzVockVLRmxNbndhaFBwVVJVdmxlR3krVVFueXc5cnVZSWNNemhCUT09Cg==",
+      "url": "https://github.com/mikebronka/inbox-releases/releases/latest/download/Inbox_0.4.3_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazFMSGs3akxsU0ZJMzhRTFpOSzRTYzBOd2RWaWVqSHNmSGtCV2RqNW9PL1h0OGlKaXBmVVlDNmdtQzNENU1lVHFrVmV3V0NVd2RvZThoZG5SVm0xeDZJTWpubENjK3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgwMjQzCWZpbGU6SW5ib3hfMC40LjJfYW1kNjQuZGViCXZlcnNpb246MC40LjIKV1lZSFpsanluQXVESlFsVVVvcmRvQkdPejM5cmw1ZGNTTVFsRUw5MmtnYmtRN2RzMUFMNnVzVDAyRVVYZFh5SkY5VVFteEREN3Jsa3I0RkYzd3E1RFE9PQo=",
-      "url": "https://github.com/mikebronka/inbox-releases/releases/latest/download/Inbox_0.4.2_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazFMSGs3akxsU0JSaUtEZDViVVIvQWhhcWlBTG9yUGkyVGQxRVpRdVExMmFhakFJN1VPbHcwWmtZUmJxM2RDWDAxQ1ZybmtvWTZhRy9vY2IwMkhBMUphYThIckt3MVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTcwMDEyCWZpbGU6SW5ib3hfMC40LjNfYW1kNjQuZGViCXZlcnNpb246MC40LjMKTUNYMEVPa2ZydmF1Q1F2WmlIazZaQS9vTVd1dVBnK1ZtS1k5a3QxckRlZ3hnOVF2RXB3MjhySXVmNDlIRFNUeXRWTVREdDBsM25Cbk1LcFRYRi81RGc9PQo=",
+      "url": "https://github.com/mikebronka/inbox-releases/releases/latest/download/Inbox_0.4.3_amd64.deb"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazFMSGs3akxsU01LWFhXWDNaOTlCWld3eGpUWWp3ak5XSDdxdjBQdEFFL3d5K015bnloM2JKSzJsWS80Wko4NEQvd3p4NnZUZ090c3orY2NFam5WaUdRWERhUkVTbEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgwMjQzCWZpbGU6SW5ib3gtMC40LjItMS54ODZfNjQucnBtCXZlcnNpb246MC40LjIKZFFxQ2RjRjRMemt6L01ZOCszSmxwUTRwTlU1ZkxGKzZHRytvTEM0a0pTUkNwQjJWMmJnZ25DT3hwUTZ5Z2ZIakJaSkREQ1lyeUFQZ3UxWUVKdXdIQmc9PQo=",
-      "url": "https://github.com/mikebronka/inbox-releases/releases/latest/download/Inbox-0.4.2-1.x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTazFMSGs3akxsU0xSQWtpbEhDdnRnZjVjMFB3T1VESWJ3Q1lmNFJXU1czckRsSFdpR2dpb0tXbUFWeHZ4YnJpRzUyaHhNR0cwZ0xwVEpLNU4wSXFzRmRCZnh1UnVGYVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTcwMDEyCWZpbGU6SW5ib3gtMC40LjMtMS54ODZfNjQucnBtCXZlcnNpb246MC40LjMKS3F6SUZOcW1tbTU0OWNJSDV5enljYW1kb2V4T0hIcno5UytVNm9JTzlVckxHMTRwcHlNSTNCOUlrWlh6T0tNcmdFY0hHUi8rS0tPSkE3ZlFIaGV3QVE9PQo=",
+      "url": "https://github.com/mikebronka/inbox-releases/releases/latest/download/Inbox-0.4.3-1.x86_64.rpm"
     }
   }
 }
